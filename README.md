@@ -1,6 +1,6 @@
 # Wisecow on Kubernetes
 
-[![CI/CD](https://github.com/nikhilBCA2022/wisecow/actions/workflows/cicd.yaml)
+[CI/CD](https://github.com/nikhilBCA2022/wisecow/actions/workflows/cicd.yaml)
 
 Wisecow is a small Bash web server that answers every request with a random fortune spoken by an ASCII cow. This repository containerizes it, deploys it to Kubernetes behind a TLS-enabled Ingress, and automates build and deployment with GitHub Actions.
 
